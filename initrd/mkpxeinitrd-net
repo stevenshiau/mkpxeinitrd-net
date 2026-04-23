@@ -467,7 +467,7 @@ fi
     copy_exec /etc/$i /etc/
   done
 # /lib/libnss_file* and libnss_nis* are required for mount.nfs, which ldd won't show. We found that by strace.
-  # Since libnss_files could be in /lib/, /lib/i386-linux-gnu (Debian), /lib64/ (Fedora)... We search them.
+  # Since libnss_files could be in /lib/, /lib/i386-linux-gnu (Debian), /lib/aarch64-linux-gnu (Debian), /lib64/ (Fedora)... We search them.
   LIBNSS_FILES_DIR="/usr/lib/"
   [ -d "/lib64" ] && LIBNSS_FILES_DIR="$LIBNSS_FILES_DIR /usr/lib64/"
   LIBNSS_FILES="$(LC_ALL=C find $LIBNSS_FILES_DIR -name "libnss_files*" -print)"

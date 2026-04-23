@@ -13,7 +13,7 @@ URL: http://www.fensystems.co.uk/SRPMS.fensys
 BuildRoot: %{_tmppath}/%{name}-buildroot
 Prefix: %{_prefix}
 Requires: coreutils, pciutils, procps, drbl >= 2.20.15
-ExclusiveArch: %{ix86}, x86_64
+ExclusiveArch: %{ix86}, x86_64, aarch64
 
 %description
 mkpxeinitrd-net is a derived program from mkinitrd-net.

@@ -53,3 +53,4 @@ maybe need to update, by
 
 4. On i386 Debian system, run toolbox/make-it.sh -> i386 deb and rpm will be created.
    On amd64 Debian system, run toolbox/pack-it.sh then ./make-deb.sh, amd64 deb will be created.
+   On arm64 Debian system, run toolbox/pack-it.sh then ./make-deb.sh, arm64 deb will be created.
