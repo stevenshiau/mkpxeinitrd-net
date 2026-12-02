@@ -1,3 +1,9 @@
+mkpxeinitrd-net (2.6.5-drbl1) unstable; urgency=medium
+
+  * Support Linux kernel version # 7.
+
+ -- Steven Shiau <steven@clonezilla.org>  Wed, 02 Dec 2026 21:37:04 +0800
+
 mkpxeinitrd-net (2.6.4-drbl1) unstable; urgency=medium
 
   * mkpxeinitrd-net: allow Linux kernel version 7.
