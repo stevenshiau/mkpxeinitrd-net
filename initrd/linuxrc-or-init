@@ -154,7 +154,7 @@ if grep -iq splash /proc/cmdline && [ -x /usr/sbin/usplash ]; then
   /usr/sbin/usplash -c -t 60 &
 fi
 
-echo 0x100 > /proc/sys/kernel/real-root-dev
+[ -e /proc/sys/kernel/real-root-dev ] && echo 0x100 > /proc/sys/kernel/real-root-dev
 # make a writable file so the /etc/resolv.conf can link to /dev/resolv.conf
 # so that udpcpc won't complain unable to write. 
 echo > /dev/resolv.conf
