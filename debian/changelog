@@ -1,3 +1,9 @@
+mkpxeinitrd-net (2.6.6-drbl1) unstable; urgency=medium
+
+  * Check for /proc/sys/kernel/real-root-dev existence before writing.
+
+ -- Steven Shiau <steven@clonezilla.org>  Wed, 09 Dec 2026 07:48:54 +0800
+
 mkpxeinitrd-net (2.6.5-drbl1) unstable; urgency=medium
 
   * Support Linux kernel version # 7.
